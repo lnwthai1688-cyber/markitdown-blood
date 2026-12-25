@@ -1,0 +1,4 @@
+namespace markitdown_blood
+pub fn heading(t: str) -> str { "# ${t}" }
+pub fn main() needs { std.sys.Stdio, std.sys.Fs } fails { std.sys.IoError } { let data = std.sys.Fs.read_text("doc.txt") ?? "Title\nbody text\n"; for line in data.lines() { std.sys.Stdio.write_out("${line}\n")? } }
+test "head" { assert heading("Hi") == "# Hi" }

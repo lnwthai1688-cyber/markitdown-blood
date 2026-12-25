@@ -1,0 +1,5 @@
+Package {
+    name: "markitdown_blood"
+    version: "0.1.0"
+    entry: "markitdown_blood.main"
+}
